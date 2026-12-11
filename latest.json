@@ -1,8 +1,8 @@
 {
-  "versionCode": 16,
-  "versionName": "1.10",
-  "url": "https://oceanfloorapp.github.io/oceanfloor/download/OceanFloor-1.10.apk",
+  "versionCode": 17,
+  "versionName": "1.11",
+  "url": "https://oceanfloorapp.github.io/oceanfloor/download/OceanFloor-1.11.apk",
   "notes": [
-    "Ajuste no modo Luar"
+    "Tomadas e alimentadores saem do app; ficam só as luminárias"
   ]
 }
